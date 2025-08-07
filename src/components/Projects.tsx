@@ -49,7 +49,7 @@ const Projects = () => {
       image: '/api/placeholder/600/400',
       technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Responsive Design'],
       github: 'https://github.com/BimalKanxa',
-      live: '#',
+      live: 'https://bimalsharma.vercel.app',
       featured: false
     },
     {
