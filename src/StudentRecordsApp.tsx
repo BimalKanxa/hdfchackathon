@@ -380,7 +380,7 @@ const StudentRecordsApp = () => {
       {showModal && (
         <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
           <div className="bg-white rounded-xl shadow-2xl w-full max-w-lg max-h-[90vh] overflow-y-auto">
-            <div className="p-6">
+            <div className="p-6 text-black">
               <div className="flex items-center justify-between mb-6">
                 <div className="flex items-center space-x-3">
                   <div className="bg-gradient-to-r from-blue-600 to-purple-600 p-2 rounded-lg">
@@ -407,7 +407,7 @@ const StudentRecordsApp = () => {
                     type="text"
                     name="name"
                     required
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                    className="w-full text-bg px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
                     value={formData.name}
                     onChange={handleInputChange}
                     placeholder="Enter student's full name"
@@ -415,7 +415,7 @@ const StudentRecordsApp = () => {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                  <label className="block  text-sm font-medium text-gray-700 mb-2">
                     Address *
                   </label>
                   <input
